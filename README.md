@@ -2,13 +2,13 @@
 <br><br>
 ## Hello World!!
 
-<img align="right" width="250" src="https://media.tenor.com/mz-FH04RlJUAAAAm/fnaf-helpy.webp" />
+<img align="right" width="200" src="https://media.tenor.com/mz-FH04RlJUAAAAi/fnaf-helpy.gif" />
 
  <br><br>
 💻 - Tenho 19 anos, sou um amante de tecnologia e videogames, e atualmente estou focado nos estudos de programação. Estou sempre buscando evoluir por meio de cursos e exercícios, aprimorando minhas habilidades e adquirindo novos conhecimentos para construir uma carreira sólida como dev.
 <br><br>
 <br><br>
-## Estou aprendendo
+## Estou aprendendo: 
 <p align="center">
   <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" style="margin: 0 8px;"/>
   <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="40" height="40" style="margin: 0 8px;"/>
@@ -31,5 +31,24 @@
 
 ---
 
+🧑‍🎓 Hoje estou no meu segundo ano na FIAP!
+
+<br><br>
+
+👨‍💻 Ultimamente tenho focado em estudar C# e a programação .NET, além de Python e Java em minha faculdade, porém quero voltar a ver Frontend com React.
+
+<br><br>
+
+💼 Estou a procura de estagio para botar em prática meus conhecimentos adquiridos e aprender mais! 
+
+<br><br>
+
+<img align="right" width="250" src="https://media.tenor.com/vi3LAGPBsLIAAAAi/helpy-fnaf-helpy.gif" />
+
+🎮 Adoro jogar nas horas vagas e ver vídeos de terror e teorias, hábito que veio com FNAF.
+
+<br><br>
+
+📞 Meus projetos estão por aqui e caso queira entrar em contato há meu Linkedin e Instagram!
 
 
