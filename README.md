@@ -5,7 +5,8 @@
 <img align="right" width="200" src="https://media.tenor.com/mz-FH04RlJUAAAAi/fnaf-helpy.gif" />
 
  <br><br>
-💻 - Tenho 19 anos, sou um amante de tecnologia e videogames, e atualmente estou focado nos estudos de programação. Estou sempre buscando evoluir por meio de cursos e exercícios, aprimorando minhas habilidades e adquirindo novos conhecimentos para construir uma carreira sólida como dev.
+💻 -Tenho 19 anos, moro em Osasco/SP e sou apaixonado por tecnologia e videogames. Atualmente, estou focado nos estudos de programação e busco evoluir constantemente por meio de cursos e exercícios, aprimorando minhas habilidades e adquirindo novos conhecimentos para construir uma carreira sólida como DEV.
+
 <br><br>
 <br><br>
 ## Estou aprendendo: 
