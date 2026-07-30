@@ -39,16 +39,26 @@
 
 <br><br>
 
+<img align="right" width="250" src="https://media.tenor.com/vi3LAGPBsLIAAAAi/helpy-fnaf-helpy.gif" />
+
 💼 Estou a procura de estagio para botar em prática meus conhecimentos adquiridos e aprender mais! 
 
 <br><br>
-
-<img align="right" width="250" src="https://media.tenor.com/vi3LAGPBsLIAAAAi/helpy-fnaf-helpy.gif" />
 
 🎮 Adoro jogar nas horas vagas e ver vídeos de terror e teorias, hábito que veio com FNAF.
 
 <br><br>
 
 📞 Meus projetos estão por aqui e caso queira entrar em contato há meu Linkedin e Instagram!
+
+<br><br>
+
+## Contatos:
+<div>
+<a href="https://www.instagram.com/ruhtra.night/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+<a href = "mailto:contato.arthursveloso@gmail.com"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+<a href="https://www.linkedin.com/in/arthurserranoveloso/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
+</div>
+
 
 
